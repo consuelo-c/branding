@@ -8,6 +8,10 @@ The brand of Banquetes Consuelo C (`consuelo-c/branding`): logo, colors, font, v
 
 A brand change happens here first, then gets copied into each project by hand.
 
+## Commits
+
+The developer runs every write command here (`git add`, `git commit`, `git push`, …). The one exception is a Claude Code session started in another repository that needs a brand change: it may commit here locally, never push, and names the commit in its own pull request for the developer to review and push.
+
 ## How the pieces relate
 
 - `README.md` holds the rules, in Spanish (Colombian, «tú», no exclamation marks — the same voice it describes). It is the human-facing spec.
