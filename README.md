@@ -40,6 +40,8 @@ Este repositorio no sabe nada de los proyectos que lo usan. Cada proyecto copia 
 
 Sombras en vez de bordes: una sombra suave (`0 1px 3px rgba(51, 51, 51, 0.12)`) es el contorno por defecto de las tarjetas, y una más marcada (`0 8px 24px rgba(51, 51, 51, 0.16)`) levanta lo que flota encima, como diálogos y menús. Los campos son la excepción: llevan un borde de 1,5px `#E5E5E5`, que se vuelve `error-fg` cuando el campo no es válido. Las esquinas son redondeadas, desde 6px en controles pequeños hasta 16px en diálogos, con píldoras a 20px; los valores son los radios y las sombras de `tokens.json`. Superficies planas: sin degradados ni texturas.
 
+**Botones.** El botón principal es amarillo. Todo botón que no es el principal es de contorno: fondo blanco, borde `neutral-800` y las esquinas de `radius-card`. No hay botón de texto: «Cancelar» y «Volver» también son de contorno.
+
 ## Íconos
 
 Un juego de íconos SVG en línea, de trazo, al estilo [Lucide](https://lucide.dev): retícula de 24, trazo de 2px, terminaciones y uniones redondeadas, `currentColor`. Sin fuentes de íconos, sin íconos PNG, sin emojis.
