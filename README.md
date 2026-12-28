@@ -27,9 +27,10 @@ Este repositorio no sabe nada de los proyectos que lo usan. Cada proyecto copia 
 - **El amarillo nunca es texto sobre blanco** (1,5:1). Es un relleno, un borde o una línea. El texto sobre amarillo es tinta.
 - **El amarillo sólido es una acción y nada más.** Al pasar el cursor es `#F2C500`, y al presionarlo `#E0B600`. Un estado que deba recordar el amarillo usa el tinte `#FFFBEB` con borde amarillo, nunca el relleno sólido.
 - **Texto oscuro sobre fondo claro, con alto contraste.** El texto principal es tinta sobre blanco; el secundario es `#6B6B6B`, nunca más claro. `#A3A3A3` es solo para texto deshabilitado.
-- **Los neutros** van `#F7F7F7` / `#E5E5E5` / `#A3A3A3` / `#8A8A8A` / `#6B6B6B`, con `#1E1E1E` como la única superficie oscura. `#8A8A8A` es el borde de un control (3,45:1 sobre blanco), nunca texto.
+- **Los neutros** van `#F7F7F7` / `#E5E5E5` / `#A3A3A3` / `#8A8A8A` / `#6B6B6B`, con `#1E1E1E` como la única superficie oscura. `#8A8A8A` es el borde de un control (3,45:1 sobre blanco), nunca texto. `#EFEFEF` es el relleno de un control al pasar el cursor.
 - **La arena** (`#7A5A2E`, `#5E4321` más oscura, `#F4ECDF` de tinte) es el color de la selección en los controles: una opción elegida lleva el tinte de relleno, borde y texto arena, y un ✓.
 - **Los pares semánticos** son texto sobre un relleno del mismo tono: éxito, advertencia, error e información (ver [Mensajes](#mensajes)). El ámbar de advertencia es a propósito más apagado que el amarillo de la marca, para que una advertencia nunca se lea como la marca.
+- **Los estados** que no son un mensaje usan dos pares más: verde azulado (`#0F766E` sobre `#CCFBF1`) y violeta (`#6D28D9` sobre `#EDE9FE`). Un marcador de estado puede llevar el dorado `#B38F00`, nunca como texto ni como relleno de un botón.
 - **Los enlaces** son texto arena `#7A5A2E` en seminegrita con un subrayado amarillo de 2px; al pasar el cursor, el texto es `#5E4321` y el subrayado arena. El azul `#1D4ED8` queda solo para la información.
 
 ## Tipografía
@@ -38,7 +39,7 @@ Este repositorio no sabe nada de los proyectos que lo usan. Cada proyecto copia 
 
 ## Forma
 
-Sombras en vez de bordes: una sombra suave (`0 1px 3px rgba(51, 51, 51, 0.12)`) es el contorno por defecto de las tarjetas, y una más marcada (`0 8px 24px rgba(51, 51, 51, 0.16)`) levanta lo que flota encima, como diálogos y menús. Los campos son la excepción: llevan un borde de 1,5px `#E5E5E5`, que se vuelve `error-fg` cuando el campo no es válido. Las esquinas son redondeadas, desde 6px en controles pequeños hasta 16px en diálogos, con píldoras a 20px; los valores son los radios y las sombras de `tokens.json`. Superficies planas: sin degradados ni texturas.
+El contorno de una tarjeta depende de la superficie. En una aplicación es un borde de 1,5px `#E5E5E5`, que se alcanza a ver en un celular a pleno sol. En un sitio web es una sombra suave (`0 1px 3px rgba(51, 51, 51, 0.12)`). Una sombra más marcada (`0 8px 24px rgba(51, 51, 51, 0.16)`) levanta lo que flota encima, como diálogos y menús. Los campos llevan un borde de 1,5px `#8A8A8A`, que se vuelve `error-fg` cuando el campo no es válido. Las esquinas son redondeadas, desde 6px en controles pequeños hasta 16px en diálogos, con píldoras a 20px; los 14px son para el bloque que destaca una cifra clave y para un hueco de una barra inferior. Los valores son los radios y las sombras de `tokens.json`. Superficies planas: sin degradados ni texturas.
 
 **Botones.** El botón principal es amarillo. Todo botón que no es el principal es de contorno: fondo blanco, borde `neutral-800` y las esquinas de `radius-card`. No hay botón de texto: «Cancelar» y «Volver» también son de contorno.
 
