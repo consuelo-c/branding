@@ -1,6 +1,6 @@
 # Banquetes Consuelo C — Marca
 
-La marca de **Banquetes Consuelo C**, una empresa de Medellín que alquila menaje y mobiliario para eventos: bodas, quinceañeros, fiestas empresariales. Lo que comparte cualquier producto de la empresa, para que todos se lean como la misma empresa: el logo, los colores, la fuente, la voz y la forma de los mensajes.
+La marca de **Banquetes Consuelo C**, una empresa de Medellín que alquila menaje y mobiliario para eventos: bodas, quinceañeros, fiestas empresariales. Lo que comparte cualquier producto de la empresa, para que todos se lean como la misma empresa: el logo, los colores, las fuentes, la voz y la forma de los mensajes.
 
 Este repositorio no sabe nada de los proyectos que lo usan. Cada proyecto copia los valores que necesita de [`tokens.json`](tokens.json) y los archivos de [`assets/`](assets/), y agrega sus propias reglas encima: las diagramaciones, los componentes, los tamaños y los espaciados son de cada proyecto.
 
@@ -8,40 +8,43 @@ Este repositorio no sabe nada de los proyectos que lo usan. Cada proyecto copia 
 
 ## Contenido
 
-- [`tokens.json`](tokens.json) — los colores, la familia tipográfica y sus pesos, y los radios y las sombras, cada uno con su uso
+- [`tokens.json`](tokens.json) — los colores, las dos familias tipográficas y sus pesos, y los radios y las sombras, cada uno con su uso
 - [`assets/`](assets/) — los archivos del logo
 - Este archivo — las reglas para usarlos
 
 ## Logo
 
 - `assets/logo.svg` es el logotipo caligráfico «Banquetes Consuelo C», de 80×22 (3,6:1), totalmente trazado, con `fill=currentColor`. Es muy delgado, así que dale un tamaño mínimo y nunca lo pongas sobre amarillo.
-- `assets/c-logo.svg` es la «C» ornamentada (14×17), con `fill=currentColor`. Representa la marca donde el logotipo no cabe, como en el ícono de una app: C blanca sobre #333, al 58 % de la altura.
+- `assets/c-logo.svg` es la «C» ornamentada (14×17), con `fill=currentColor`. Representa la marca donde el logotipo no cabe, como en el ícono de una app: C blanca sobre `ink-deep` `#2E2620`, al 58 % de la altura, en `assets/app-icon.svg`.
 - La caligrafía del logo es la fuente Flaemische Kanzleischrift (`flaemische-kanzleischrift-400-normal`, peso 400, estilo normal). Los SVG ya vienen trazados, así que no necesitas la fuente para usar el logo; sirve solo para rehacerlo o ampliarlo.
-- Los `*-ink.svg` van rellenos de #333 y los `*-white.svg` de blanco, para donde no se puede usar `currentColor`.
+- Los `*-ink.svg` van rellenos de `#4A4038` y los `*-white.svg` de blanco, para donde no se puede usar `currentColor`.
 - `assets/source/` guarda los SVG originales de la marca tal como se entregaron (`fill="black"`). Los demás archivos son los mismos trazos con otro color. No los redibujes.
 - El logo nunca compone texto: la caligrafía es solo el logo.
 
 ## Color
 
-- **Marca:** amarillo `#FFD313`, tinta `#333333`, blanco. Un solo esquema claro.
-- **El amarillo nunca es texto sobre blanco** (1,5:1). Es un relleno, un borde o una línea. El texto sobre amarillo es tinta.
-- **El amarillo sólido es una acción y nada más.** Al pasar el cursor es `#F2C500`, y al presionarlo `#E0B600`. Un estado que deba recordar el amarillo usa el tinte `#FFFBEB` con borde amarillo, nunca el relleno sólido.
-- **Texto oscuro sobre fondo claro, con alto contraste.** El texto principal es tinta sobre blanco; el secundario es `#6B6B6B`, nunca más claro. `#A3A3A3` es solo para texto deshabilitado.
-- **Los neutros** van `#F7F7F7` / `#E5E5E5` / `#A3A3A3` / `#8A8A8A` / `#6B6B6B`, con `#1E1E1E` como la única superficie oscura. `#8A8A8A` es el borde de un control (3,45:1 sobre blanco), nunca texto. `#EFEFEF` es el relleno de un control al pasar el cursor.
-- **La arena** (`#7A5A2E`, `#5E4321` más oscura, `#F4ECDF` de tinte) es el color de la selección en los controles: una opción elegida lleva el tinte de relleno, borde y texto arena, y un ✓.
+- **Marca:** marfil y oro. Un fondo blanco cálido (`#FCFCFA`), tinta espresso (`#4A4038`) y bronce (`#7A5800`), con el amarillo `#FFD313` de la empresa. Un solo esquema claro.
+- **El amarillo es una acción o una selección, y nada más.** Es un relleno, un borde o una línea: nunca texto sobre un fondo claro (1,5:1) y el logo nunca va sobre él. Al pasar el cursor es `#F0C000`, y al presionarlo `#DDAE00`. Un resaltado que deba recordar el amarillo usa el tinte `#FFF6D1`, que es el relleno de la fila bajo el cursor o el teclado; la tinta sobre él pasa AA.
+- **Las tintas:** `ink` `#4A4038` para el texto, los bordes fuertes y lo seleccionado; `ink-soft` `#655A50` para el texto secundario, nunca más claro; `ink-deep` `#2E2620` es la única superficie oscura (un menú lateral o el menú de un celular). El blanco sobre `ink-deep` supera 14:1 y el amarillo supera 10:1.
+- **Los fondos y las líneas:** `white` `#FFFFFF` para tarjetas y campos, `ivory` `#FCFCFA` para la página, `sand` `#ECE8E0` para bandas, encabezados de tabla y controles deshabilitados. `line` `#7E7366` es el borde de un control (3:1 o más), nunca texto. `line-soft` `#DAD4CA` es solo para divisiones y el contorno de una tarjeta, nunca el borde de un control. `placeholder` `#6E655B` es el texto de ayuda dentro de un campo.
+- **Los enlaces y el acento** son `bronze` `#7A5800`: enlaces, texto de acento, títulos de sección y el anillo de foco. Nunca un relleno.
 - **Los pares semánticos** son texto sobre un relleno del mismo tono: éxito, advertencia, error e información (ver [Mensajes](#mensajes)). El ámbar de advertencia es a propósito más apagado que el amarillo de la marca, para que una advertencia nunca se lea como la marca.
-- **Los estados** que no son un mensaje usan dos pares más: verde azulado (`#0F766E` sobre `#CCFBF1`) y violeta (`#6D28D9` sobre `#EDE9FE`). Un marcador de estado puede llevar el dorado `#B38F00`, nunca como texto ni como relleno de un botón.
-- **Los enlaces** son texto arena `#7A5A2E` en seminegrita con un subrayado amarillo de 2px; al pasar el cursor, el texto es `#5E4321` y el subrayado arena. El azul `#1D4ED8` queda solo para la información.
+- **Los estados** que no son un mensaje usan tres pares más: cobre (`#8A3F12` sobre `#F8E8DC`), verde azulado (`#1D5E5A` sobre `#DFF0EC`) y ciruela (`#5E3A6E` sobre `#EEE6F2`). Son solo para un estado: nunca un mensaje ni un acento. La marca no nombra ningún estado de pedido.
 
 ## Tipografía
 
-**Work Sans**, pesos 400, 500, 600 y 700, para todo el texto. Mayúscula inicial solo en la primera palabra para títulos, botones y etiquetas («Nuevo pedido», «Fecha del evento»); los títulos de documentos impresos van en MAYÚSCULAS («RECIBO DE CAJA»).
+- **Fraunces**, peso 600, para los títulos y los títulos de sección.
+- **Public Sans**, pesos 400, 500, 600 y 700, para todo lo demás: texto, etiquetas, campos, botones, insignias, tablas y todas las cifras, dinero incluido, con números alineados a la línea base y tabulares.
+- Las dos son de licencia SIL Open Font License (OFL). Los documentos impresos usan el mismo par, en negro sobre blanco.
+- Mayúscula inicial solo en la primera palabra para títulos, botones y etiquetas («Nuevo pedido», «Fecha del evento»); los títulos de documentos impresos van en MAYÚSCULAS («RECIBO DE CAJA»).
 
 ## Forma
 
-El contorno de una tarjeta depende de la superficie. En una aplicación es un borde de 1,5px `#E5E5E5`, que se alcanza a ver en un celular a pleno sol. En un sitio web es una sombra suave (`0 1px 3px rgba(51, 51, 51, 0.12)`). Una sombra más marcada (`0 8px 24px rgba(51, 51, 51, 0.16)`) levanta lo que flota encima, como diálogos y menús. Los campos llevan un borde de 1,5px `#8A8A8A`, que se vuelve `error-fg` cuando el campo no es válido. Las esquinas son redondeadas, desde 6px en controles pequeños hasta 16px en diálogos, con píldoras a 20px; los 14px son para el bloque que destaca una cifra clave y para un hueco de una barra inferior. Los valores son los radios y las sombras de `tokens.json`. Superficies planas: sin degradados ni texturas.
+Cada tipo de control tiene su propia forma, para distinguirlos sin depender del color. Todo control lleva un borde visible, la opacidad nunca muestra un estado, y el foco es un doble anillo: el color de la página y luego `bronze`. El contorno de una tarjeta depende de la superficie. En una aplicación es un borde de 1px `line-soft`. En un sitio web es una sombra suave (`0 1px 3px rgba(51, 51, 51, 0.12)`). Una sombra más marcada (`0 8px 24px rgba(46, 38, 32, 0.16)`, del espresso `ink-deep`) levanta lo que flota encima, como diálogos y menús. Las esquinas son redondeadas: 6px en controles, 10px en mensajes y superficies pequeñas, 16px en tarjetas y diálogos, con píldoras y círculos completos. Los valores son los radios y las sombras de `tokens.json`. Superficies planas: sin degradados ni texturas.
 
-**Botones.** El botón principal es amarillo. Todo botón que no es el principal es de contorno: fondo blanco, borde `neutral-800` y las esquinas de `radius-card`. No hay botón de texto: «Cancelar» y «Volver» también son de contorno.
+El relieve del botón, el pozo de un campo y el alto de 48px son de cada aplicación, no de la marca.
+
+**Botones.** El botón principal es amarillo. Todo botón que no es el principal es de contorno: fondo blanco y borde `ink`. No hay botón de texto: «Cancelar» y «Volver» también son de contorno.
 
 ## Íconos
 
@@ -67,14 +70,14 @@ Lo que un producto le responde a su usuario: una advertencia, un error, una conf
 
 | Tipo | Cuándo | Texto sobre relleno |
 | --- | --- | --- |
-| Éxito | Algo se hizo | `#1B7F4B` sobre `#DCFCE7` |
-| Advertencia | Algo no parece estar bien, y el usuario aún puede continuar | `#B45309` sobre `#FEF3C7` |
-| Error | Algo bloquea: no se puede hacer hasta corregirlo | `#B3261E` sobre `#FEE2E2` |
-| Información | Algo se explica, sin nada que corregir | `#1D4ED8` sobre `#DBEAFE` |
+| Éxito | Algo se hizo | `#2C6A34` sobre `#E6F2E3` |
+| Advertencia | Algo no parece estar bien, y el usuario aún puede continuar | `#7A4B00` sobre `#FFF0C7` |
+| Error | Algo bloquea: no se puede hacer hasta corregirlo | `#A3281C` sobre `#FCE9E4` |
+| Información | Algo se explica, sin nada que corregir | `#1F5A85` sobre `#E3EEF6` |
 
 ### Cómo se ven
 
-- Texto sobre un relleno del mismo tono (`success-fg` sobre `success-bg`, y así con los demás): sin borde, sin sombra, esquinas `radius-md` (8px).
+- Texto sobre un relleno del mismo tono (`success-fg` sobre `success-bg`, y así con los demás): sin borde, sin sombra, esquinas `radius-md` (10px).
 - Una advertencia puede empezar con ⚠. Ningún otro ícono ni emoji.
 - El error de un campo va debajo del campo, en `error-fg`, y el borde del campo se vuelve `error-fg`.
 

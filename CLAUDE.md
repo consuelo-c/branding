@@ -24,8 +24,9 @@ The developer runs every write command here (`git add`, `git commit`, `git push`
 - `assets/source/` holds the originals as delivered (`fill="black"`, with a C2PA metadata block). Never edit or redraw them.
 - Every other file in `assets/` is the same paths with only the fill swapped:
   - `logo.svg`, `c-logo.svg`: `fill="currentColor"`, metadata stripped
-  - `*-ink.svg`: `#333333`; `*-white.svg`: `#FFFFFF` (metadata kept)
+  - `*-ink.svg`: `#4A4038`; `*-white.svg`: `#FFFFFF` (metadata kept)
 - The `fill="white"` inside the wordmark files belongs to the clip path, not the logo color; leave it.
+- `app-icon.svg` is the `c-logo.svg` shapes with `fill="#FFFFFF"` on an `ink-deep` (`#2E2620`) square: the app icon.
 - To regenerate a variant, copy the source file and replace only the `fill="black"` attributes.
 
 ## Checks
